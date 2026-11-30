@@ -1,1 +1,1 @@
-worker: python -m RestrictDL
+worker: python -u owner_test.py

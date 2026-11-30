@@ -1,0 +1,4 @@
+# Railway owner-only diagnostic
+This branch runs owner_test.py instead of the legacy downloader. It tests normal Telegram forwarding in a channel you own and reports protection metadata; it does not establish whether the original MTProto download feature works.
+Set BOT_TOKEN, OWNER_ID (single integer), TEST_CHANNEL_ID (numeric channel ID) in Railway. Add the bot as administrator in your own test channel, start the bot in private chat, and post your own media. No MongoDB, Telegram user session, API hash, phone number, password or OTP is required. No public domain or HTTP healthcheck is needed. Use one replica. Do not deploy the original worker without a further security review.
+The upstream configuration included account cookie material; do not use it. Removing it from this branch does not remove it from Git history.
